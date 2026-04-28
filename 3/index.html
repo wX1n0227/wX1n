@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mech Clash</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.164.1/build/three.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main id="game-shell" aria-label="3D mech fighting game">
+      <canvas id="game"></canvas>
+      <section class="hud" aria-label="game status">
+        <div class="pilot-panel">
+          <span class="label">ALPHA</span>
+          <div class="bar"><span id="player-hp"></span></div>
+        </div>
+        <div class="round-panel">
+          <span id="round-state">ENGAGE</span>
+          <strong id="score">0 : 0</strong>
+        </div>
+        <div class="pilot-panel right">
+          <span class="label">OMEGA</span>
+          <div class="bar enemy"><span id="enemy-hp"></span></div>
+        </div>
+      </section>
+      <section class="weapon-panel" aria-label="weapon status">
+        <span class="label">WEAPON</span>
+        <strong id="weapon">BLADE</strong>
+      </section>
+      <div id="lock" class="lock"></div>
+      <button id="restart" class="restart" type="button">REBOOT</button>
+    </main>
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>
